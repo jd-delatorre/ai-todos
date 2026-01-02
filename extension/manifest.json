@@ -1,0 +1,38 @@
+{
+  "name": "ChatGPT → Trello (MVP)",
+  "description": "One-click: convert a ChatGPT response into a Trello board.",
+  "version": "0.1.0",
+  "manifest_version": 3,
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://trello.com/*"],
+      "js": ["src/trello_auth_content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage", "tabs"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://trello.com/*",
+    "https://api.trello.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "ChatGPT→Trello"
+  }
+
+}

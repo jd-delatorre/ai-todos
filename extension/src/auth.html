@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Connect Trello</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; padding: 16px; }
+      .box { max-width: 520px; }
+      button { padding: 10px 12px; border-radius: 10px; border: 1px solid #ddd; cursor: pointer; }
+      .muted { opacity: 0.75; margin-top: 10px; }
+      pre { background: #f6f6f6; padding: 10px; border-radius: 10px; overflow: auto; }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h2>Connect Trello</h2>
+      <p>This will open Trello authorization so the extension can create boards & cards.</p>
+      <button id="connect">Connect Trello</button>
+      <div class="muted" id="status"></div>
+      <pre id="debug" style="display:none;"></pre>
+    </div>
+    <script src="./auth.js"></script>
+  </body>
+</html>

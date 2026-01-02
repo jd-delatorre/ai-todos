@@ -1,0 +1,23 @@
+/* Inline toolbar-style button */
+.cgtb-btn-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  font: 12px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.9);
+  cursor: pointer;
+  user-select: none;
+}
+
+.cgtb-btn-inline:hover {
+  background: rgba(255,255,255,0.10);
+}
+
+.cgtb-btn-inline:active {
+  transform: translateY(1px);
+}
